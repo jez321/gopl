@@ -1,5 +1,5 @@
 module github.com/jez321/gopl
 
-go 1.17
+go 1.26.0
 
-require golang.org/x/net v0.0.0-20211104170005-ce137452f963
+require golang.org/x/net v0.65.0
